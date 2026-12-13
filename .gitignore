@@ -1,0 +1,16 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+
+# Vercel local state
+.vercel/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Package manager and tool logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
